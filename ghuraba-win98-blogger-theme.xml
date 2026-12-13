@@ -1,0 +1,938 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<office:document-content xmlns:office="urn:oasis:names:tc:opendocument:xmlns:office:1.0" xmlns:style="urn:oasis:names:tc:opendocument:xmlns:style:1.0" xmlns:text="urn:oasis:names:tc:opendocument:xmlns:text:1.0" xmlns:table="urn:oasis:names:tc:opendocument:xmlns:table:1.0" xmlns:draw="urn:oasis:names:tc:opendocument:xmlns:drawing:1.0" xmlns:fo="urn:oasis:names:tc:opendocument:xmlns:xsl-fo-compatible:1.0" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:meta="urn:oasis:names:tc:opendocument:xmlns:meta:1.0" xmlns:number="urn:oasis:names:tc:opendocument:xmlns:datastyle:1.0" xmlns:svg="urn:oasis:names:tc:opendocument:xmlns:svg-compatible:1.0" xmlns:chart="urn:oasis:names:tc:opendocument:xmlns:chart:1.0" xmlns:dr3d="urn:oasis:names:tc:opendocument:xmlns:dr3d:1.0" xmlns:math="http://www.w3.org/1998/Math/MathML" xmlns:form="urn:oasis:names:tc:opendocument:xmlns:form:1.0" xmlns:script="urn:oasis:names:tc:opendocument:xmlns:script:1.0" xmlns:ooo="http://openoffice.org/2004/office" xmlns:ooow="http://openoffice.org/2004/writer" xmlns:oooc="http://openoffice.org/2004/calc" xmlns:dom="http://www.w3.org/2001/xml-events" xmlns:xforms="http://www.w3.org/2002/xforms" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" office:version="1.2">
+  <office:font-face-decls>
+    <style:font-face style:name="Courier New" style:font-family-generic="modern" style:font-pitch="fixed" svg:font-family="'Courier New'" />
+  </office:font-face-decls>
+  <office:automatic-styles>
+    <style:style style:name="fr2" style:family="graphic" style:parent-style-name="Formula"><style:graphic-properties style:vertical-pos="middle" style:vertical-rel="text" style:horizontal-pos="center" style:horizontal-rel="paragraph-content" style:wrap="none" /></style:style>
+    <style:style style:name="fr1" style:family="graphic" style:parent-style-name="Formula"><style:graphic-properties style:vertical-pos="middle" style:vertical-rel="text" /></style:style>
+  </office:automatic-styles>
+<office:body>
+<office:text>
+<text:p text:style-name="Text_20_body">&lt;?xml version=&quot;1.0&quot;
+encoding=&quot;UTF-8&quot; ?&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!DOCTYPE html&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;html b:css='false'
+b:defaultmessages='true' b:layoutsVersion='3' b:responsive='true'
+xmlns='http://www.w3.org/1999/xhtml'
+xmlns:b='http://www.google.com/2005/gml/b'
+xmlns:data='http://www.google.com/2005/gml/data'
+xmlns:expr='http://www.google.com/2005/gml/expr'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;head&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;meta
+content='width=device-width, initial-scale=1'
+name='viewport'/&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;title&gt;&lt;data:view.title.escaped/&gt;&lt;/title&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:skin&gt;&lt;![CDATA[</text:p>
+<text:p text:style-name="Text_20_body">/* Variable Declarations for
+Blogger Theme Customizer */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;desktop.bg&quot; description=&quot;Desktop Background
+Color&quot; type=&quot;color&quot; default=&quot;#0d0d13&quot;
+value=&quot;#0d0d13&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;window.bg&quot; description=&quot;Window Background
+Color&quot; type=&quot;color&quot; default=&quot;#161720&quot;
+value=&quot;#161720&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;panel.bg&quot; description=&quot;Panel Background Color&quot;
+type=&quot;color&quot; default=&quot;#1c1d28&quot;
+value=&quot;#1c1d28&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;well.bg&quot; description=&quot;Well Background Color&quot;
+type=&quot;color&quot; default=&quot;#101117&quot;
+value=&quot;#101117&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;bevel.light&quot; description=&quot;Bevel Light Border
+Color&quot; type=&quot;color&quot; default=&quot;#323545&quot;
+value=&quot;#323545&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;bevel.mid&quot; description=&quot;Bevel Mid Border
+Color&quot; type=&quot;color&quot; default=&quot;#222430&quot;
+value=&quot;#222430&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;bevel.dark&quot; description=&quot;Bevel Dark Border
+Color&quot; type=&quot;color&quot; default=&quot;#08080c&quot;
+value=&quot;#08080c&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;accent.crimson&quot; description=&quot;Crimson Accent&quot;
+type=&quot;color&quot; default=&quot;#8e1f30&quot;
+value=&quot;#8e1f30&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;accent.crimson.bright&quot; description=&quot;Bright Crimson
+Accent&quot; type=&quot;color&quot; default=&quot;#d13b52&quot;
+value=&quot;#d13b52&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;titlebar.start&quot; description=&quot;Titlebar Start
+Gradient&quot; type=&quot;color&quot; default=&quot;#8e1f30&quot;
+value=&quot;#8e1f30&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;titlebar.mid&quot; description=&quot;Titlebar Mid
+Gradient&quot; type=&quot;color&quot; default=&quot;#5c1420&quot;
+value=&quot;#5c1420&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;titlebar.end&quot; description=&quot;Titlebar End
+Gradient&quot; type=&quot;color&quot; default=&quot;#1c1d28&quot;
+value=&quot;#1c1d28&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;text.primary&quot; description=&quot;Primary Text Color&quot;
+type=&quot;color&quot; default=&quot;#f4efe8&quot;
+value=&quot;#f4efe8&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;text.secondary&quot; description=&quot;Secondary Text
+Color&quot; type=&quot;color&quot; default=&quot;#b8b2a8&quot;
+value=&quot;#b8b2a8&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">/* &lt;Variable
+name=&quot;text.muted&quot; description=&quot;Muted Text Color&quot;
+type=&quot;color&quot; default=&quot;#78746c&quot;
+value=&quot;#78746c&quot;/&gt; */</text:p>
+<text:p text:style-name="Text_20_body">:root {</text:p>
+<text:p text:style-name="Text_20_body">--bg-desktop: #0d0d13;</text:p>
+<text:p text:style-name="Text_20_body">--bg-win: #161720;</text:p>
+<text:p text:style-name="Text_20_body">--bg-win-alt: #1c1d28;</text:p>
+<text:p text:style-name="Text_20_body">--bg-well: #101117;</text:p>
+<text:p text:style-name="Text_20_body">--bg-well-soft: #13141b;</text:p>
+<text:p text:style-name="Text_20_body">--bevel-light: #323545;</text:p>
+<text:p text:style-name="Text_20_body">--bevel-mid: #222430;</text:p>
+<text:p text:style-name="Text_20_body">--bevel-dark: #08080c;</text:p>
+<text:p text:style-name="Text_20_body">--bevel-inner-dark:
+#101117;</text:p>
+<text:p text:style-name="Text_20_body">--accent-crimson:
+#8e1f30;</text:p>
+<text:p text:style-name="Text_20_body">--accent-crimson-bright:
+#d13b52;</text:p>
+<text:p text:style-name="Text_20_body">--accent-bar-start:
+#8e1f30;</text:p>
+<text:p text:style-name="Text_20_body">--accent-bar-mid:
+#5c1420;</text:p>
+<text:p text:style-name="Text_20_body">--accent-bar-end:
+#1c1d28;</text:p>
+<text:p text:style-name="Text_20_body">--text-primary: #f4efe8;</text:p>
+<text:p text:style-name="Text_20_body">--text-secondary:
+#b8b2a8;</text:p>
+<text:p text:style-name="Text_20_body">--text-muted: #78746c;</text:p>
+<text:p text:style-name="Text_20_body">--border-subtle:
+#282a35;</text:p>
+<text:p text:style-name="Text_20_body">--font-pixel: 'IBM Plex Mono',
+ui-monospace, monospace;</text:p>
+<text:p text:style-name="Text_20_body">--font-mono: 'IBM Plex Mono',
+ui-monospace, monospace;</text:p>
+<text:p text:style-name="Text_20_body">--font-serif: 'Newsreader',
+Georgia, 'Times New Roman', serif;</text:p>
+<text:p text:style-name="Text_20_body">--z-base: 1;</text:p>
+<text:p text:style-name="Text_20_body">--z-crt: 40;</text:p>
+<text:p text:style-name="Text_20_body">--z-taskbar: 60;</text:p>
+<text:p text:style-name="Text_20_body">--z-startmenu: 70;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">*, *::before, *::after {
+box-sizing: border-box; }</text:p>
+<text:p text:style-name="Text_20_body">html { scroll-behavior: smooth;
+scrollbar-color: #363846 #101117; }</text:p>
+<text:p text:style-name="Text_20_body">body {</text:p>
+<text:p text:style-name="Text_20_body">margin: 0;</text:p>
+<text:p text:style-name="Text_20_body">min-height: 100dvh;</text:p>
+<text:p text:style-name="Text_20_body">background-color:
+var(--bg-desktop);</text:p>
+<text:p text:style-name="Text_20_body">background-image:
+radial-gradient(ellipse at 50% 10%, rgba(110, 20, 36, 0.22) 0%,
+transparent 62%),</text:p>
+<text:p text:style-name="Text_20_body">linear-gradient(rgba(255, 255,
+255, 0.024) 1px, transparent 1px),</text:p>
+<text:p text:style-name="Text_20_body">linear-gradient(90deg, rgba(255,
+255, 255, 0.024) 1px, transparent 1px);</text:p>
+<text:p text:style-name="Text_20_body">background-size: 100% 100%, 24px
+24px, 24px 24px;</text:p>
+<text:p text:style-name="Text_20_body">color:
+var(--text-primary);</text:p>
+<text:p text:style-name="Text_20_body">font-family:
+var(--font-mono);</text:p>
+<text:p text:style-name="Text_20_body">font-size: 13px;</text:p>
+<text:p text:style-name="Text_20_body">line-height: 1.65;</text:p>
+<text:p text:style-name="Text_20_body">padding: 18px 16px 68px;</text:p>
+<text:p text:style-name="Text_20_body">overflow-x: hidden;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">::selection { background:
+#8e1f30; color: #f7f3ed; }</text:p>
+<text:p text:style-name="Text_20_body">:focus-visible { outline: 2px
+solid var(--accent-crimson-bright); outline-offset: 2px; }</text:p>
+<text:p text:style-name="Text_20_body">::-webkit-scrollbar { width:
+15px; height: 15px; }</text:p>
+<text:p text:style-name="Text_20_body">::-webkit-scrollbar-track {
+background: #101117; border-left: 1px solid #050508; }</text:p>
+<text:p text:style-name="Text_20_body">::-webkit-scrollbar-thumb
+{</text:p>
+<text:p text:style-name="Text_20_body">background: #2b2d38;</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-left: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-bottom: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">::-webkit-scrollbar-thumb:hover {
+background: #3a3d4d; }</text:p>
+<text:p text:style-name="Text_20_body">.skip-link {</text:p>
+<text:p text:style-name="Text_20_body">position: absolute; left:
+-9999px; top: 8px;</text:p>
+<text:p text:style-name="Text_20_body">background:
+var(--accent-bar-start); color: var(--text-primary);</text:p>
+<text:p text:style-name="Text_20_body">padding: 8px 12px; font-family:
+var(--font-pixel); font-size: 12px;</text:p>
+<text:p text:style-name="Text_20_body">z-index: 100; text-decoration:
+none; border: 2px solid var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.skip-link:focus { left: 12px;
+}</text:p>
+<text:p text:style-name="Text_20_body">.crt-overlay {</text:p>
+<text:p text:style-name="Text_20_body">position: fixed; inset: 0;
+pointer-events: none; z-index: var(--z-crt);</text:p>
+<text:p text:style-name="Text_20_body">background:
+repeating-linear-gradient(0deg, rgba(0, 0, 0, 0.14) 0px, rgba(0, 0, 0,
+0.14) 1px, transparent 1px, transparent 3px);</text:p>
+<text:p text:style-name="Text_20_body">opacity: 0.55; transition:
+opacity 0.2s ease;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">body.crt-off .crt-overlay {
+opacity: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.win-raised {</text:p>
+<text:p text:style-name="Text_20_body">background:
+var(--bg-win);</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-left: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-bottom: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">box-shadow: inset 1px 1px 0
+var(--bevel-mid), inset -1px -1px 0 var(--bevel-inner-dark), 6px 8px
+24px rgba(0, 0, 0, 0.55);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-panel {</text:p>
+<text:p text:style-name="Text_20_body">background:
+var(--bg-win-alt);</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-left: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-bottom: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">box-shadow: inset 1px 1px 0
+var(--bevel-mid), inset -1px -1px 0 var(--bevel-inner-dark);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-inset {</text:p>
+<text:p text:style-name="Text_20_body">background:
+var(--bg-well);</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-left: 2px solid
+var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-bottom: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">box-shadow: inset 1px 1px 0
+#020204, inset -1px -1px 0 var(--bevel-mid);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-btn {</text:p>
+<text:p text:style-name="Text_20_body">display: inline-flex;
+align-items: center; justify-content: center; gap: 6px;</text:p>
+<text:p text:style-name="Text_20_body">padding: 5px 12px; min-height:
+30px; background: #232530; color: var(--text-primary);</text:p>
+<text:p text:style-name="Text_20_body">font-family: var(--font-pixel);
+font-size: 11px; letter-spacing: 0.02em;</text:p>
+<text:p text:style-name="Text_20_body">text-decoration: none; cursor:
+pointer;</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-light); border-left: 2px solid var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-dark); border-bottom: 2px solid var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">transition: background-color
+0.15s ease, color 0.15s ease;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-btn:hover { background:
+#2f3242; color: #ffffff; }</text:p>
+<text:p text:style-name="Text_20_body">.win-btn:active,
+.win-btn.is-active {</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-dark); border-left: 2px solid var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-light); border-bottom: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">background: #171820; transform:
+translateY(1px);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-btn-crimson { background:
+#531420; border-top-color: #9e3d4f; border-left-color: #9e3d4f;
+}</text:p>
+<text:p text:style-name="Text_20_body">.win-btn-crimson:hover {
+background: #6c1a2a; }</text:p>
+<text:p text:style-name="Text_20_body">.desktop-shell { max-width:
+1200px; margin: 0 auto; position: relative; z-index: var(--z-base);
+}</text:p>
+<text:p text:style-name="Text_20_body">.desktop-shortcuts { display:
+flex; flex-wrap: wrap; gap: 10px 16px; margin: 0 0 14px; padding: 0;
+list-style: none; }</text:p>
+<text:p text:style-name="Text_20_body">.shortcut-link {</text:p>
+<text:p text:style-name="Text_20_body">display: inline-flex;
+align-items: center; gap: 8px; padding: 6px 10px;</text:p>
+<text:p text:style-name="Text_20_body">color: var(--text-secondary);
+text-decoration: none; font-family: var(--font-pixel); font-size:
+11px;</text:p>
+<text:p text:style-name="Text_20_body">border: 1px dashed transparent;
+background: rgba(20, 21, 28, 0.55);</text:p>
+<text:p text:style-name="Text_20_body">transition: border-color 0.15s
+ease, color 0.15s ease, background-color 0.15s ease;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.shortcut-link:hover { color:
+var(--text-primary); border-color: var(--accent-crimson); background:
+rgba(91, 20, 33, 0.28); }</text:p>
+<text:p text:style-name="Text_20_body">.shortcut-icon { width: 18px;
+height: 18px; flex-shrink: 0; color: var(--accent-crimson-bright);
+}</text:p>
+<text:p text:style-name="Text_20_body">.main-window { transition:
+max-width 0.2s ease; }</text:p>
+<text:p text:style-name="Text_20_body">body.win-maximized .desktop-shell
+{ max-width: 1440px; }</text:p>
+<text:p text:style-name="Text_20_body">body.win-minimized
+.main-window-body { display: none; }</text:p>
+<text:p text:style-name="Text_20_body">.win-titlebar {</text:p>
+<text:p text:style-name="Text_20_body">display: flex; align-items:
+center; justify-content: space-between; gap: 10px;</text:p>
+<text:p text:style-name="Text_20_body">padding: 5px 8px;</text:p>
+<text:p text:style-name="Text_20_body">background:
+linear-gradient(90deg, var(--accent-bar-start) 0%, var(--accent-bar-mid)
+52%, var(--accent-bar-end) 100%);</text:p>
+<text:p text:style-name="Text_20_body">border-bottom: 2px solid
+var(--bevel-dark); user-select: none;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-titlebar-sub { background:
+linear-gradient(90deg, #272936 0%, #191b24 100%); }</text:p>
+<text:p text:style-name="Text_20_body">.win-titlebar-left { display:
+flex; align-items: center; gap: 8px; min-width: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.win-title-text { font-family:
+var(--font-pixel); font-size: 11.5px; font-weight: 700; color: #f4efe8;
+letter-spacing: 0.05em; white-space: nowrap; overflow: hidden;
+text-overflow: ellipsis; }</text:p>
+<text:p text:style-name="Text_20_body">.win-controls { display: flex;
+align-items: center; gap: 3px; flex-shrink: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.win-ctrl-btn {</text:p>
+<text:p text:style-name="Text_20_body">width: 22px; height: 20px;
+padding: 0; display: inline-flex; align-items: center; justify-content:
+center;</text:p>
+<text:p text:style-name="Text_20_body">background: #232530; color:
+var(--text-primary); cursor: pointer;</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-light); border-left: 2px solid var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-dark); border-bottom: 2px solid var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-ctrl-btn:hover { background:
+#333646; }</text:p>
+<text:p text:style-name="Text_20_body">.win-ctrl-btn:active {</text:p>
+<text:p text:style-name="Text_20_body">border-top-color:
+var(--bevel-dark); border-left-color: var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-right-color:
+var(--bevel-light); border-bottom-color: var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.win-menubar {</text:p>
+<text:p text:style-name="Text_20_body">display: flex; flex-wrap: wrap;
+align-items: center; justify-content: space-between; gap: 10px;</text:p>
+<text:p text:style-name="Text_20_body">padding: 6px 10px; background:
+var(--bg-win); border-bottom: 1px solid var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">box-shadow: inset 0 -1px 0
+var(--bevel-mid);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.menu-links { display: flex;
+flex-wrap: wrap; align-items: center; gap: 4px; }</text:p>
+<text:p text:style-name="Text_20_body">.menu-item { padding: 4px 9px;
+font-family: var(--font-mono); color: var(--text-primary);
+text-decoration: none; border: 1px solid transparent; }</text:p>
+<text:p text:style-name="Text_20_body">.menu-item:hover { background:
+var(--accent-bar-start); border-color: var(--accent-crimson); color:
+#ffffff; }</text:p>
+<text:p text:style-name="Text_20_body">.address-search { display: flex;
+align-items: center; gap: 6px; flex: 1 1 240px; max-width: 360px;
+}</text:p>
+<text:p text:style-name="Text_20_body">.address-label { font-family:
+var(--font-pixel); font-size: 10px; color: var(--text-muted);
+white-space: nowrap; }</text:p>
+<text:p text:style-name="Text_20_body">.address-input {</text:p>
+<text:p text:style-name="Text_20_body">width: 100%; padding: 4px 8px;
+background: var(--bg-well); color: var(--text-primary); font-family:
+var(--font-mono);</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-dark); border-left: 2px solid var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-light); border-bottom: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.address-input::placeholder {
+color: var(--text-muted); }</text:p>
+<text:p text:style-name="Text_20_body">.y2k-ticker {</text:p>
+<text:p text:style-name="Text_20_body">overflow: hidden; background:
+#0d0d13; border-bottom: 2px solid var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">padding: 5px 10px; font-family:
+var(--font-mono); font-size: 11.5px; color:
+var(--accent-crimson-bright); letter-spacing: 0.04em;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.y2k-ticker-track { display:
+inline-block; white-space: nowrap; animation: ticker-scroll 34s linear
+infinite; }</text:p>
+<text:p text:style-name="Text_20_body">.y2k-ticker:hover
+.y2k-ticker-track { animation-play-state: paused; }</text:p>
+<text:p text:style-name="Text_20_body">.y2k-ticker-track span {
+padding-right: 48px; }</text:p>
+<text:p text:style-name="Text_20_body">@keyframes ticker-scroll { 0% {
+transform: translateX(0); } 100% { transform: translateX(-50%); }
+}</text:p>
+<text:p text:style-name="Text_20_body">@media (prefers-reduced-motion:
+reduce) {</text:p>
+<text:p text:style-name="Text_20_body">.y2k-ticker-track { animation:
+none; white-space: normal; }</text:p>
+<text:p text:style-name="Text_20_body">.crt-overlay { display: none;
+}</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.main-window-body { padding:
+14px; background: var(--bg-win); }</text:p>
+<text:p text:style-name="Text_20_body">.blog-grid { display: grid;
+grid-template-columns: 280px minmax(0, 1fr); gap: 16px; align-items:
+start; }</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-col { display: flex;
+flex-direction: column; gap: 14px; }</text:p>
+<text:p text:style-name="Text_20_body">.main-col { display: flex;
+flex-direction: column; gap: 16px; min-width: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.widget-box-body { padding: 12px;
+font-family: var(--font-mono); line-height: 1.55; color:
+var(--text-secondary); }</text:p>
+<text:p text:style-name="Text_20_body">.profile-card { display: flex;
+align-items: center; gap: 10px; padding: 8px; margin-bottom: 10px;
+}</text:p>
+<text:p text:style-name="Text_20_body">.profile-avatar { width: 52px;
+height: 52px; object-fit: cover; border: 2px solid var(--bevel-light);
+flex-shrink: 0; filter: contrast(1.08); }</text:p>
+<text:p text:style-name="Text_20_body">.profile-name { margin: 0 0 3px;
+font-family: var(--font-pixel); font-size: 12px; color:
+var(--text-primary); }</text:p>
+<text:p text:style-name="Text_20_body">.profile-tag { display:
+inline-block; padding: 1px 6px; background: #48121d; border: 1px solid
+var(--accent-crimson); color: #f3d7dc; font-size: 10px; font-family:
+var(--font-mono); }</text:p>
+<text:p text:style-name="Text_20_body">.profile-quote { margin: 8px 0
+10px; padding: 8px 10px; font-family: var(--font-serif); font-style:
+italic; font-size: 14px; color: var(--text-primary); border-left: 2px
+solid var(--accent-crimson); background: rgba(14, 15, 20, 0.75);
+}</text:p>
+<text:p text:style-name="Text_20_body">.contributor-list { list-style:
+none; padding: 0; margin: 8px 0 0; display: flex; flex-direction:
+column; gap: 6px; }</text:p>
+<text:p text:style-name="Text_20_body">.contributor-list a { display:
+flex; align-items: center; justify-content: space-between; padding: 5px
+8px; color: var(--text-secondary); text-decoration: none; background:
+var(--bg-well); border: 1px solid var(--border-subtle); }</text:p>
+<text:p text:style-name="Text_20_body">.contributor-list a:hover {
+color: #ffffff; border-color: var(--accent-crimson); }</text:p>
+<text:p text:style-name="Text_20_body">.dir-list { list-style: none;
+margin: 0; padding: 4px; }</text:p>
+<text:p text:style-name="Text_20_body">.dir-list li + li { margin-top:
+3px; }</text:p>
+<text:p text:style-name="Text_20_body">.dir-list a { display: flex;
+align-items: center; gap: 8px; padding: 6px 8px; color:
+var(--text-primary); text-decoration: none; font-family:
+var(--font-mono); font-size: 12px; border: 1px solid transparent;
+}</text:p>
+<text:p text:style-name="Text_20_body">.dir-list a:hover, .dir-list
+li.selected a { background: #4d131f; border-color:
+var(--accent-crimson); color: #ffffff; }</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-widgets &gt;
+.widget:not(#PageList1):not(#BlogArchive1):not(#Label1) {</text:p>
+<text:p text:style-name="Text_20_body">background: var(--bg-win-alt);
+border-top: 2px solid var(--bevel-light); border-left: 2px solid
+var(--bevel-light);</text:p>
+<text:p text:style-name="Text_20_body">border-right: 2px solid
+var(--bevel-dark); border-bottom: 2px solid var(--bevel-dark);</text:p>
+<text:p text:style-name="Text_20_body">box-shadow: inset 1px 1px 0
+var(--bevel-mid), inset -1px -1px 0 var(--bevel-inner-dark);</text:p>
+<text:p text:style-name="Text_20_body">padding: 10px 12px; font-family:
+var(--font-mono); font-size: 12px; color:
+var(--text-secondary);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-widgets &gt;
+.widget:not(#PageList1):not(#BlogArchive1):not(#Label1) h2,</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-widgets &gt;
+.widget:not(#PageList1):not(#BlogArchive1):not(#Label1) h3 {</text:p>
+<text:p text:style-name="Text_20_body">margin: 0 0 8px; font-family:
+var(--font-mono); font-size: 11.5px; font-weight: 700; text-transform:
+uppercase; letter-spacing: 0.05em; color: var(--text-primary);</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-widgets &gt; .widget a {
+color: var(--accent-crimson-bright); text-decoration: none; }</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-widgets &gt; .widget
+a:hover { text-decoration: underline; }</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-widgets
+input[type=&quot;text&quot;], .sidebar-widgets
+input[type=&quot;search&quot;] {</text:p>
+<text:p text:style-name="Text_20_body">width: 100%; padding: 5px 8px;
+background: var(--bg-well); color: var(--text-primary); font-family:
+var(--font-mono); font-size: 12px; border: 2px inset var(--bevel-mid);
+margin-bottom: 6px;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-widgets
+input[type=&quot;submit&quot;], .sidebar-widgets button {</text:p>
+<text:p text:style-name="Text_20_body">padding: 4px 10px; background:
+#232530; color: var(--text-primary); font-family: var(--font-mono);
+font-size: 11.5px; font-weight: 600;</text:p>
+<text:p text:style-name="Text_20_body">border-top: 2px solid
+var(--bevel-light); border-left: 2px solid var(--bevel-light);
+border-right: 2px solid var(--bevel-dark); border-bottom: 2px solid
+var(--bevel-dark); cursor: pointer;</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">.widget-box-body ul { list-style:
+none; margin: 0; padding: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.widget-box-body a { color:
+var(--accent-crimson-bright); text-decoration: none; }</text:p>
+<text:p text:style-name="Text_20_body">.widget-box-body a:hover {
+text-decoration: underline; }</text:p>
+<text:p text:style-name="Text_20_body">.label-cloud { display: flex;
+flex-wrap: wrap; gap: 6px; }</text:p>
+<text:p text:style-name="Text_20_body">.label-chip { display:
+inline-flex; align-items: center; gap: 4px; padding: 4px 8px;
+background: var(--bg-well); border: 1px solid var(--bevel-mid); color:
+var(--text-primary) !important; font-family: var(--font-mono);
+font-size: 11.5px; }</text:p>
+<text:p text:style-name="Text_20_body">.label-chip:hover { border-color:
+var(--accent-crimson); background: #361018; text-decoration: none
+!important; }</text:p>
+<text:p text:style-name="Text_20_body">.badge-row { display: flex;
+flex-wrap: wrap; gap: 6px; margin-top: 8px; }</text:p>
+<text:p text:style-name="Text_20_body">.badge-88x31 { display:
+inline-flex; align-items: center; justify-content: center; min-width:
+88px; height: 31px; padding: 0 7px; font-family: var(--font-pixel);
+font-size: 9px; letter-spacing: 0.03em; color: #f2ece4; background:
+linear-gradient(180deg, #2b131b 0%, #121319 100%); border-top: 2px solid
+var(--bevel-light); border-left: 2px solid var(--bevel-light);
+border-right: 2px solid var(--bevel-dark); border-bottom: 2px solid
+var(--bevel-dark); }</text:p>
+<text:p text:style-name="Text_20_body">.hero-viewport { position:
+relative; margin: 10px; overflow: hidden; background: #07070b;
+}</text:p>
+<text:p text:style-name="Text_20_body">.hero-banner-img { display:
+block; width: 100%; max-height: 340px; object-fit: cover;
+object-position: center; filter: contrast(1.06); }</text:p>
+<text:p text:style-name="Text_20_body">.hero-caption-bar { display:
+flex; flex-wrap: wrap; align-items: flex-end; justify-content:
+space-between; gap: 12px; padding: 16px 18px 18px; background:
+linear-gradient(180deg, rgba(16, 17, 23, 0.92) 0%, #101116 100%);
+border-top: 2px solid var(--bevel-mid); }</text:p>
+<text:p text:style-name="Text_20_body">.blog-main-title { margin: 0;
+font-family: var(--font-serif); font-size: clamp(1.6rem, 3vw, 2.35rem);
+font-weight: 500; line-height: 1.15; letter-spacing: -0.02em; color:
+var(--text-primary); }</text:p>
+<text:p text:style-name="Text_20_body">.blog-main-title a { color:
+inherit; text-decoration: none; }</text:p>
+<text:p text:style-name="Text_20_body">.blog-sub-meta { margin: 5px 0 0;
+font-family: var(--font-mono); font-size: 12px; color:
+var(--text-secondary); }</text:p>
+<text:p text:style-name="Text_20_body">.featured-inner { padding: 14px
+16px; display: flex; flex-wrap: wrap; align-items: center;
+justify-content: space-between; gap: 12px; background:
+linear-gradient(135deg, rgba(72, 18, 29, 0.25) 0%, rgba(16, 17, 23,
+0.96) 60%); }</text:p>
+<text:p text:style-name="Text_20_body">.featured-title { margin: 0 0
+4px; font-family: var(--font-serif); font-size: 1.35rem; font-weight:
+500; color: var(--text-primary); }</text:p>
+<text:p text:style-name="Text_20_body">.featured-desc { margin: 0;
+font-family: var(--font-mono); font-size: 12px; color:
+var(--text-secondary); max-width: 58ch; }</text:p>
+<text:p text:style-name="Text_20_body">.post-window { margin-bottom:
+14px; }</text:p>
+<text:p text:style-name="Text_20_body">.post-window:last-child {
+margin-bottom: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.post-inner { padding: 16px 18px
+14px; background: var(--bg-well); margin: 8px; border-top: 2px solid
+var(--bevel-dark); border-left: 2px solid var(--bevel-dark);
+border-right: 2px solid var(--bevel-light); border-bottom: 2px solid
+var(--bevel-light); }</text:p>
+<text:p text:style-name="Text_20_body">.post-window.is-index-card
+.post-inner { padding: 14px 18px; }</text:p>
+<text:p text:style-name="Text_20_body">.post-window.is-index-card
+.post-meta { border-bottom: none; padding-bottom: 0; margin-bottom: 0;
+}</text:p>
+<text:p text:style-name="Text_20_body">.post-window.is-index-card
+.post-footer-bar { margin-top: 12px; padding-top: 10px; }</text:p>
+<text:p text:style-name="Text_20_body">.post-title { margin: 0 0 8px;
+font-family: var(--font-serif); font-size: clamp(1.38rem, 2.2vw,
+1.8rem); font-weight: 500; line-height: 1.24; color:
+var(--text-primary); text-wrap: balance; }</text:p>
+<text:p text:style-name="Text_20_body">.post-title a { color: inherit;
+text-decoration: none; }</text:p>
+<text:p text:style-name="Text_20_body">.post-title a:hover { color:
+var(--accent-crimson-bright); }</text:p>
+<text:p text:style-name="Text_20_body">.post-meta { display: flex;
+flex-wrap: wrap; align-items: center; gap: 8px 14px; padding-bottom:
+12px; margin-bottom: 16px; border-bottom: 1px dashed var(--bevel-mid);
+font-family: var(--font-mono); font-size: 12px; color:
+var(--text-secondary); }</text:p>
+<text:p text:style-name="Text_20_body">.post-meta-badge { padding: 2px
+7px; background: #23161c; border: 1px solid #592531; color: #e9c6cd;
+font-size: 11px; }</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner { max-width:
+68ch; font-family: var(--font-mono); line-height: 1.72; color:
+var(--text-primary) !important; overflow-wrap: anywhere; }</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner p,
+.post-body-inner div, .post-body-inner span, .post-body-inner h1,
+.post-body-inner h2, .post-body-inner h3, .post-body-inner h4 { color:
+inherit !important; background-color: transparent !important;
+font-family: inherit !important; }</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner h4 {
+font-weight: 400; font-size: 16.5px; line-height: 1.72; margin: 0;
+}</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner h2,
+.post-body-inner h3 { margin-top: 1.35em; margin-bottom: 0.5em;
+font-size: 1.25rem; font-weight: 600; color: #f3ede4 !important;
+}</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner p { margin: 0 0
+0.95em; }</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner a { color:
+var(--accent-crimson-bright) !important; text-decoration: underline;
+text-underline-offset: 3px; }</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner a:hover { color:
+#ff95a6 !important; }</text:p>
+<text:p text:style-name="Text_20_body">.post-body-inner img { max-width:
+100%; height: auto; border: 2px solid var(--bevel-mid); }</text:p>
+<text:p text:style-name="Text_20_body">.post-empty-note { padding: 12px
+14px; background: #14151c; border: 1px dashed var(--bevel-mid);
+font-family: var(--font-mono); font-size: 12px; color:
+var(--text-muted); }</text:p>
+<text:p text:style-name="Text_20_body">.post-footer-bar { display: flex;
+flex-wrap: wrap; align-items: center; justify-content: space-between;
+gap: 10px; margin-top: 16px; padding-top: 12px; border-top: 1px dashed
+var(--bevel-mid); }</text:p>
+<text:p text:style-name="Text_20_body">.post-labels { display: flex;
+flex-wrap: wrap; gap: 6px; }</text:p>
+<text:p text:style-name="Text_20_body">.status-banner { padding: 10px
+14px; margin-bottom: 14px; font-family: var(--font-mono); font-size:
+12.5px; color: var(--text-primary); display: flex; flex-wrap: wrap;
+align-items: center; justify-content: space-between; gap: 8px;
+}</text:p>
+<text:p text:style-name="Text_20_body">.blog-pager { display: flex;
+flex-wrap: wrap; align-items: center; justify-content: space-between;
+gap: 10px; padding: 10px 12px; margin-top: 14px; }</text:p>
+<text:p text:style-name="Text_20_body">.comments-section { margin-top:
+18px; padding-top: 14px; border-top: 2px solid var(--bevel-mid);
+}</text:p>
+<text:p text:style-name="Text_20_body">.comments-title { margin: 0 0
+10px; font-family: var(--font-pixel); font-size: 11px; color:
+var(--text-primary); }</text:p>
+<text:p text:style-name="Text_20_body">.comment-item { padding: 10px
+12px; margin-bottom: 10px; background: #15161e; border: 1px solid
+var(--bevel-mid); font-size: 14.5px; }</text:p>
+<text:p text:style-name="Text_20_body">.comment-author { font-family:
+var(--font-mono); font-size: 12px; color: var(--accent-crimson-bright);
+margin-bottom: 4px; }</text:p>
+<text:p text:style-name="Text_20_body">.comment-iframe-shell { padding:
+4px; background: #ece8e1; border-top: 2px solid var(--bevel-dark);
+border-left: 2px solid var(--bevel-dark); border-right: 2px solid
+var(--bevel-light); border-bottom: 2px solid var(--bevel-light);
+}</text:p>
+<text:p text:style-name="Text_20_body">.win-taskbar { position: fixed;
+left: 0; right: 0; bottom: 0; height: 44px; padding: 4px 8px; display:
+flex; align-items: center; justify-content: space-between; gap: 8px;
+background: var(--bg-win); border-top: 2px solid var(--bevel-light);
+box-shadow: inset 0 1px 0 var(--bevel-mid); z-index: var(--z-taskbar);
+}</text:p>
+<text:p text:style-name="Text_20_body">.taskbar-left { display: flex;
+align-items: center; gap: 6px; min-width: 0; flex: 1; }</text:p>
+<text:p text:style-name="Text_20_body">.start-btn { font-weight: 700;
+padding: 4px 11px; min-height: 32px; flex-shrink: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.taskbar-divider { width: 2px;
+height: 26px; background: var(--bevel-dark); border-right: 1px solid
+var(--bevel-light); margin: 0 2px; flex-shrink: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.taskbar-tasks { display: flex;
+align-items: center; gap: 5px; overflow: hidden; }</text:p>
+<text:p text:style-name="Text_20_body">.task-pill { max-width: 190px;
+white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+font-family: var(--font-mono); font-size: 11.5px; }</text:p>
+<text:p text:style-name="Text_20_body">.system-tray { display: flex;
+align-items: center; gap: 8px; padding: 3px 10px; min-height: 32px;
+font-family: var(--font-mono); font-size: 12px; font-variant-numeric:
+tabular-nums; color: var(--text-primary); flex-shrink: 0; }</text:p>
+<text:p text:style-name="Text_20_body">.tray-toggle { padding: 2px 7px;
+min-height: 22px; font-size: 10px; }</text:p>
+<text:p text:style-name="Text_20_body">.start-menu { position: fixed;
+left: 8px; bottom: 48px; width: 256px; z-index: var(--z-startmenu);
+display: none; }</text:p>
+<text:p text:style-name="Text_20_body">.start-menu.is-open { display:
+grid; grid-template-columns: 32px 1fr; }</text:p>
+<text:p text:style-name="Text_20_body">.start-sidebar-banner {
+background: linear-gradient(180deg, #1b1119 0%, #641726 100%); color:
+#f4efe8; writing-mode: vertical-rl; transform: rotate(180deg); padding:
+12px 6px; font-family: var(--font-pixel); font-size: 11px;
+letter-spacing: 0.08em; display: flex; align-items: center; }</text:p>
+<text:p text:style-name="Text_20_body">.start-menu-items { list-style:
+none; margin: 0; padding: 6px; background: var(--bg-win); }</text:p>
+<text:p text:style-name="Text_20_body">.start-menu-items a,
+.start-menu-items button { width: 100%; display: flex; align-items:
+center; gap: 8px; padding: 8px 10px; border: none; background:
+transparent; color: var(--text-primary); font-family: var(--font-mono);
+font-size: 12.5px; text-align: left; text-decoration: none; cursor:
+pointer; }</text:p>
+<text:p text:style-name="Text_20_body">.start-menu-items a:hover,
+.start-menu-items button:hover { background: var(--accent-bar-start);
+color: #ffffff; }</text:p>
+<text:p text:style-name="Text_20_body">.start-sep { height: 1px;
+background: var(--bevel-dark); border-bottom: 1px solid
+var(--bevel-mid); margin: 4px 0; }</text:p>
+<text:p text:style-name="Text_20_body">@media (max-width: 860px)
+{</text:p>
+<text:p text:style-name="Text_20_body">body { padding: 10px 8px 62px;
+}</text:p>
+<text:p text:style-name="Text_20_body">.blog-grid {
+grid-template-columns: 1fr; }</text:p>
+<text:p text:style-name="Text_20_body">.sidebar-col { order: 2;
+}</text:p>
+<text:p text:style-name="Text_20_body">.main-col { order: 1; }</text:p>
+<text:p text:style-name="Text_20_body">.post-inner { padding: 14px 14px
+12px; margin: 6px; }</text:p>
+<text:p text:style-name="Text_20_body">.taskbar-tasks { display: none;
+}</text:p>
+<text:p text:style-name="Text_20_body">.address-search { max-width:
+100%; }</text:p>
+<text:p text:style-name="Text_20_body">}</text:p>
+<text:p text:style-name="Text_20_body">]]&gt;&lt;/b:skin&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/head&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;body&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='crt-overlay'&gt;&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='skip-link'
+href='#main-feed'&gt;SKIP TO CONTENT&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='desktop-shell'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Header Desktop Shortcuts
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;ul
+class='desktop-shortcuts'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;li&gt;&lt;a
+class='shortcut-link'
+href='https://lettersfromghuraba.blogspot.com/'&gt;GHURABA.EXE&lt;/a&gt;&lt;/li&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;li&gt;&lt;a
+class='shortcut-link'
+href='https://lettersfromghuraba.blogspot.com/2026/11/a-brief-biography-of-ghuraba.html'&gt;BIOGRAPHY.TXT&lt;/a&gt;&lt;/li&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;li&gt;&lt;a
+class='shortcut-link'
+href='https://lettersfromghuraba.blogspot.com/2026/12/social-network.html'&gt;SOCIALS.LNK&lt;/a&gt;&lt;/li&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;li&gt;&lt;a
+class='shortcut-link' href='https://discord.gg/xwyGjjhTux'
+target='_blank'&gt;SANCTUARY.URL&lt;/a&gt;&lt;/li&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/ul&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Main Window Outer Panel
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div class='main-window
+win-raised'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='win-titlebar'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='win-titlebar-left'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span
+class='win-title-text'&gt;C:\GHURABA\FOREIGNER_IN_THE_FAMILIAR.EXE&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='win-controls'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;button class='win-ctrl-btn'
+aria-label='Minimize'&gt;_&lt;/button&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;button class='win-ctrl-btn'
+aria-label='Maximize'&gt;&amp;#9633;&lt;/button&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;button class='win-ctrl-btn'
+aria-label='Close'&gt;&amp;#10005;&lt;/button&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Menubar Links
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='win-menubar'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='menu-links'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='menu-item'
+href='https://lettersfromghuraba.blogspot.com/'&gt;Home&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='menu-item'
+href='https://lettersfromghuraba.blogspot.com/2026/11/a-brief-biography-of-ghuraba.html'&gt;Biography&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='menu-item'
+href='https://lettersfromghuraba.blogspot.com/2026/12/social-network.html'&gt;Socials&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='menu-item'
+href='https://lettersfromghuraba.blogspot.com/2026/12/journal.html'&gt;Journal&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='menu-item'
+href='https://lettersfromghuraba.blogspot.com/2026/12/literature.html'&gt;Literature&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Ticker Bar
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='y2k-ticker'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='y2k-ticker-track'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span&gt;SYS://ONLINE //
+GHURABA: FOREIGNER IN THE FAMILIAR. // &quot;BE IN THIS WORLD AS IF YOU
+ARE A STRANGER OR A TRAVELER.&quot; // ARCHIVE STREAM
+ACTIVE&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span&gt;SYS://ONLINE //
+GHURABA: FOREIGNER IN THE FAMILIAR. // &quot;BE IN THIS WORLD AS IF YOU
+ARE A STRANGER OR A TRAVELER.&quot; // ARCHIVE STREAM
+ACTIVE&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Main Window Body
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='main-window-body'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='blog-grid'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Main Content Column
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:section id='main-col'
+class='main-col' showaddelement='yes' maxwidgets=''
+locked='false'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:widget id='Blog1'
+locked='true' title='Blog Posts' type='Blog' version='2'
+visible='true'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:includable
+id='main'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+id='main-feed'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:loop values='data:posts'
+var='post'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Filter out Pinned
+Biography Post from repeating in main stream --&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:if cond='data:post.url !=
+&quot;https://lettersfromghuraba.blogspot.com/2026/11/a-brief-biography-of-ghuraba.html&quot;
+and data:post.url !=
+&quot;https://lettersfromghuraba.blogspot.com/2026/11/about-me-ghuraba-stranger-be-in-this.html&quot;'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div class='post-window
+win-panel is-index-card'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div class='win-titlebar
+win-titlebar-sub'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span
+class='win-title-text'&gt;ENTRY_FILE.HTM&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='post-inner'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;h4
+class='post-title'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a
+expr:href='data:post.url'&gt;&lt;data:post.title/&gt;&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/h4&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='post-meta'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span&gt;AUTHOR:
+&lt;data:post.author.name/&gt;&lt;/span&gt; |</text:p>
+<text:p text:style-name="Text_20_body">&lt;span&gt;TIME:
+&lt;data:post.date/&gt;&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='post-footer-bar'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='win-btn
+win-btn-crimson' expr:href='data:post.url'&gt;OPEN ENTRY
+-&amp;gt;&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:if&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:loop&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:includable&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:widget&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:section&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Sidebar Column
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:section id='sidebar-col'
+class='sidebar-col' showaddelement='yes' maxwidgets=''
+locked='false'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:widget id='Profile1'
+locked='false' title='User Profile' type='Profile' version='2'
+visible='true'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:includable
+id='main'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='win-panel'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div class='win-titlebar
+win-titlebar-sub'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span
+class='win-title-text'&gt;[USER_PROFILE.DAT]&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='widget-box-body'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div class='profile-card
+win-inset'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='profile-name'&gt;GHURABA.&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span
+class='profile-tag'&gt;STRANGER // TRAVELER&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='profile-quote'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&quot;Be in this world as if you
+are a stranger or a traveler.&quot;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='contributor-list'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a
+href='https://www.blogger.com/profile/16972961347849836516'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span&gt;GHURABA.&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span
+class='profile-tag'&gt;ADMIN // AUTHOR&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:includable&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:widget&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:widget id='PageList1'
+locked='false' title='Pages' type='PageList' version='2'
+visible='true'/&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:widget id='BlogArchive1'
+locked='false' title='Archive' type='BlogArchive' version='2'
+visible='true'/&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;b:widget id='Label1'
+locked='false' title='Tags' type='Label' version='2'
+visible='true'/&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/b:section&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;!-- Win98 Taskbar
+--&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='win-taskbar'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='taskbar-left'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;button class='win-btn
+start-btn'&gt;Start&lt;/button&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='taskbar-divider'&gt;&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div
+class='taskbar-tasks'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span class='win-btn task-pill
+is-active'&gt;GHURABA_OS.EXE&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;a class='win-btn task-pill'
+href='https://lettersfromghuraba.blogspot.com/2026/11/a-brief-biography-of-ghuraba.html'&gt;BIOGRAPHY.TXT&lt;/a&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;div class='system-tray
+win-inset'&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span&gt;CRT:ON&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;span
+class='clock-display'&gt;00:00&lt;/span&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/div&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/body&gt;</text:p>
+<text:p text:style-name="Text_20_body">&lt;/html&gt;</text:p>
+</office:text>
+</office:body>
+</office:document-content>
